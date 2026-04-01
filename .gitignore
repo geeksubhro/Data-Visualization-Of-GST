@@ -17,3 +17,5 @@ __pycache__/
 
 # macOS system files
 .DS_Store
+/GST_Plots.pdf
+/.idea/vcs.xml
